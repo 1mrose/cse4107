@@ -4,3 +4,10 @@
     - check my other repository for textbooks (will update link if I can)
 
 if you need any help, mail --> lamiya.tarannum@iut-dhaka.edu
+
+
+K.N. King TextBook Exercise Solutions
+- https://gitlab.com/mhamdyx/c-programming-a-modern-approach-2nd-ed-solutions [better]
+- https://github.com/williamgherman/c-solutions
+- https://github.com/younggyoseo/knk-c-programming
+- http://knking.com/books/c2/answers/c12.html   [official][bad]
